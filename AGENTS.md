@@ -31,3 +31,5 @@ use the editor.
 
 ## FIGS prototype structure
 - Keep the sample catalog in `src/data/figs-products.ts`, share demo bag state through `src/lib/figs-store.tsx`, and implement each shopping journey as a file-based route; this keeps the prototype easy to edit without adding backend coupling.
+- Mount the shared storefront and bag provider at the root; navigation and bag state remain consistent between shopping pages.
+- Keep checkout customer details and owner edits in component memory only; this demonstration must not transmit customer information or mutate the supplied sample catalog.

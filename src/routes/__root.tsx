@@ -12,6 +12,8 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { FigsStoreProvider } from "@/lib/figs-store";
+import { Storefront } from "@/components/figs/storefront";
 
 function NotFoundComponent() {
   return (
@@ -84,13 +86,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "FIGS.pk — Hand-Embroidered Clothing" },
       {
         name: "description",
-        content: "A fashion storefront concept for FIGS.pk, celebrating traditional hand embroidery.",
+        content:
+          "A fashion storefront concept for FIGS.pk, celebrating traditional hand embroidery.",
       },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "FIGS.pk — Hand-Embroidered Clothing" },
       {
         property: "og:description",
-        content: "A fashion storefront concept for FIGS.pk, celebrating traditional hand embroidery.",
+        content:
+          "A fashion storefront concept for FIGS.pk, celebrating traditional hand embroidery.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -135,8 +139,11 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <FigsStoreProvider>
+        <Storefront>
+          <Outlet />
+        </Storefront>
+      </FigsStoreProvider>
     </QueryClientProvider>
   );
 }
