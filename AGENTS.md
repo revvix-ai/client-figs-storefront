@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## FIGS prototype structure
+- Keep the sample catalog in `src/data/figs-products.ts`, share demo bag state through `src/lib/figs-store.tsx`, and implement each shopping journey as a file-based route; this keeps the prototype easy to edit without adding backend coupling.
