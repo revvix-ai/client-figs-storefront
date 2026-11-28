@@ -19,7 +19,7 @@ import {
   formatPrice,
   WHATSAPP_URL,
 } from "@/data/figs-products";
-import logo from "@/assets/figs-logo.jpg.asset.json";
+import logo from "@/assets/figs-logo.jpg";
 export function QuantityControl({
   quantity,
   onChange,
@@ -113,7 +113,7 @@ export function Storefront({ children }: { children: ReactNode }) {
               <Menu />
             </Button>
             <Link to="/" aria-label="FIGS.pk home">
-              <img src={logo.url} alt="FIGS" className="figs-brand-logo" />
+              <img src={logo} alt="FIGS" className="figs-brand-logo" />
             </Link>
           </div>
           <nav className="hidden items-center gap-7 lg:flex">

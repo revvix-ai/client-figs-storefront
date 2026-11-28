@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CRAFT_IMAGE } from "@/data/figs-products";
 import { figsHead } from "@/lib/figs-head";
-import logo from "@/assets/figs-logo.jpg.asset.json";
+import logo from "@/assets/figs-logo.jpg";
 export const Route = createFileRoute("/our-story")({
   head: () =>
     figsHead(
@@ -38,7 +38,7 @@ function Story() {
         </span>
       </div>
       <section className="figs-section grid gap-10 md:grid-cols-[1fr_2fr]">
-        <img src={logo.url} alt="Original FIGS boutique logo" className="w-full max-w-xs" />
+        <img src={logo} alt="Original FIGS boutique logo" className="w-full max-w-xs" />
         <div>
           <p className="figs-eyebrow">Traditional threads, contemporary expression</p>
           <h2 className="figs-display mt-4 text-4xl">The language of embroidery.</h2>

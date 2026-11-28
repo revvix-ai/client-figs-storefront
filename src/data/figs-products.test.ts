@@ -4,14 +4,7 @@ import { calculateCartSubtotal, PRODUCTS, WHATSAPP_NUMBER } from "@/data/figs-pr
 
 describe("FIGS sample catalog pricing", () => {
   it("keeps the published historical demonstration prices exact", () => {
-    expect(PRODUCTS.map((product) => product.price)).toEqual([
-      3200,
-      3500,
-      3650,
-      3200,
-      null,
-      null,
-    ]);
+    expect(PRODUCTS.map((product) => product.price)).toEqual([3200, 3500, 3650, 3200, null, null]);
   });
 
   it("does not assign a checkout price to enquiry-only samples", () => {

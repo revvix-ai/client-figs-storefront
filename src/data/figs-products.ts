@@ -1,11 +1,11 @@
-import chiffonMakri from "@/assets/chiffon-makri-concept.webp.asset.json";
-import embroideryCraft from "@/assets/embroidery-craft-concept.webp.asset.json";
-import figsHero from "@/assets/figs-editorial-hero.webp.asset.json";
-import jacquardBanarsi from "@/assets/jacquard-banarsi-concept.webp.asset.json";
-import khaddarCrossStitch from "@/assets/khaddar-cross-stitch-concept.webp.asset.json";
-import linenGuddi from "@/assets/linen-guddi-concept.webp.asset.json";
-import linenMahrani from "@/assets/linen-mahrani-concept.webp.asset.json";
-import marinaShawl from "@/assets/marina-shawl-concept.webp.asset.json";
+import chiffonMakri from "@/assets/chiffon-makri-concept.webp";
+import embroideryCraft from "@/assets/embroidery-craft-concept.webp";
+import figsHero from "@/assets/figs-editorial-hero.webp";
+import jacquardBanarsi from "@/assets/jacquard-banarsi-concept.webp";
+import khaddarCrossStitch from "@/assets/khaddar-cross-stitch-concept.webp";
+import linenGuddi from "@/assets/linen-guddi-concept.webp";
+import linenMahrani from "@/assets/linen-mahrani-concept.webp";
+import marinaShawl from "@/assets/marina-shawl-concept.webp";
 
 export type ProductCategory = "winter" | "chiffon" | "heritage" | "shawls";
 export type ProductCategoryFilter = ProductCategory | "all";
@@ -34,7 +34,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Guddi Tanka",
     pieces: 3,
     price: 3200,
-    image: linenGuddi.url,
+    image: linenGuddi,
     imageAlt: "Concept photo of an ivory embroidered linen suit",
     isConceptImage: true,
   },
@@ -47,7 +47,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Cross Stitch",
     pieces: 3,
     price: 3500,
-    image: khaddarCrossStitch.url,
+    image: khaddarCrossStitch,
     imageAlt: "Concept photo of a charcoal winter embroidered suit",
     isConceptImage: true,
   },
@@ -60,7 +60,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Pakka Tanka",
     pieces: 3,
     price: 3650,
-    image: jacquardBanarsi.url,
+    image: jacquardBanarsi,
     imageAlt: "Concept photo of a dark jacquard suit with embroidery",
     isConceptImage: true,
   },
@@ -73,7 +73,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Pakka Tanka",
     pieces: 3,
     price: 3200,
-    image: linenMahrani.url,
+    image: linenMahrani,
     imageAlt: "Concept photo of a stone linen suit with an embroidered neckline",
     isConceptImage: true,
   },
@@ -86,7 +86,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Makri Tanka",
     pieces: 2,
     price: null,
-    image: chiffonMakri.url,
+    image: chiffonMakri,
     imageAlt: "Concept photo of a light chiffon embroidered ensemble",
     isConceptImage: true,
   },
@@ -99,7 +99,7 @@ export const PRODUCTS: FigsProduct[] = [
     embroidery: "Kalamkari",
     pieces: null,
     price: null,
-    image: marinaShawl.url,
+    image: marinaShawl,
     imageAlt: "Concept photo of an ivory embroidered shawl",
     isConceptImage: true,
   },
@@ -113,8 +113,8 @@ export const CATEGORY_OPTIONS: Array<{ value: ProductCategoryFilter; label: stri
   { value: "shawls", label: "Shawls & dupattas" },
 ];
 
-export const HERO_IMAGE = figsHero.url;
-export const CRAFT_IMAGE = embroideryCraft.url;
+export const HERO_IMAGE = figsHero;
+export const CRAFT_IMAGE = embroideryCraft;
 export const WHATSAPP_NUMBER = "923119600784";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}`;
 

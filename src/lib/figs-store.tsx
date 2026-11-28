@@ -18,7 +18,12 @@ const FigsStoreContext = createContext<FigsStoreValue | null>(null);
 const CART_STORAGE_KEY = "figs-demo-cart-v1";
 
 function isCartLine(value: unknown): value is CartLine {
-  if (typeof value !== "object" || value === null || !("productSlug" in value) || !("quantity" in value)) {
+  if (
+    typeof value !== "object" ||
+    value === null ||
+    !("productSlug" in value) ||
+    !("quantity" in value)
+  ) {
     return false;
   }
 
