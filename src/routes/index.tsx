@@ -3,6 +3,22 @@ import { createFileRoute } from "@tanstack/react-router";
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "FIGS.pk — Tradition, Beautifully Worn" },
+      {
+        name: "description",
+        content: "Explore a fashion concept for FIGS.pk and its traditional hand-embroidered clothing.",
+      },
+      { property: "og:title", content: "FIGS.pk — Tradition, Beautifully Worn" },
+      {
+        property: "og:description",
+        content: "Explore a fashion concept for FIGS.pk and its traditional hand-embroidered clothing.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 

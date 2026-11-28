@@ -1,7 +1,5 @@
 # FIGS.pk prototype
 
-- [ ] Build the editorial storefront and responsive design system with clearly identified concept photography.
-- [ ] Check the supplied `abcasdf.jpg` logo filename and use the provided WhatsApp contact for enquiries.
-- [ ] Add catalog browsing, search, filters, product details, and a working demo bag.
-- [ ] Add simulated checkout and a client-only owner preview.
-- [ ] Verify key shopping flows on desktop and mobile, run tests, and check preview diagnostics.
+- [x] Prepare the brand tokens, concept photography, supplied logo, favicon, sample catalog, demo bag logic, and sample-price tests.
+- [ ] Finish the storefront pages, catalog discovery, product details, bag, simulated checkout, and owner preview — paused because workspace credits ran out.
+- [ ] Run the shopping flows on desktop and mobile, run tests, and check preview diagnostics after implementation resumes.

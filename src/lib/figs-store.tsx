@@ -22,12 +22,15 @@ function isCartLine(value: unknown): value is CartLine {
     return false;
   }
 
+  if (typeof value.productSlug !== "string" || typeof value.quantity !== "number") return false;
+
+  const product = getProductBySlug(value.productSlug);
+
   return (
-    typeof value.productSlug === "string" &&
     Number.isInteger(value.quantity) &&
     value.quantity > 0 &&
-    getProductBySlug(value.productSlug)?.price !== null &&
-    getProductBySlug(value.productSlug) !== undefined
+    product !== undefined &&
+    product.price !== null
   );
 }
 
