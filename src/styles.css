@@ -111,18 +111,6 @@ textarea:focus-visible {
   flex-direction: column;
 }
 
-.figs-announcement {
-  min-height: 34px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.35rem 1rem;
-  background: var(--ink);
-  color: var(--ivory);
-  font-size: 0.63rem;
-  text-align: center;
-}
-
 .figs-header {
   position: sticky;
   top: 0;
@@ -130,6 +118,115 @@ textarea:focus-visible {
   border-bottom: 1px solid var(--border);
   background: color-mix(in oklch, var(--background) 94%, transparent);
   backdrop-filter: blur(18px);
+}
+
+.figs-makers-mark {
+  display: flex;
+  height: 32px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  overflow: hidden;
+  box-shadow: inset 0 -1px var(--border);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 0.75rem;
+}
+
+.figs-makers-flower {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  color: #846528;
+}
+
+.figs-makers-flower > span {
+  position: absolute;
+  top: 1px;
+  left: 6px;
+  width: 6px;
+  height: 7px;
+  border: 1px solid currentColor;
+  border-radius: 60% 60% 50% 50%;
+  background: linear-gradient(90deg, transparent 42%, currentColor 42% 58%, transparent 58%);
+  transform-origin: 50% 8px;
+  rotate: calc(var(--petal, 0) * 72deg);
+}
+
+.figs-makers-flower > span:nth-child(2) {
+  --petal: 1;
+}
+
+.figs-makers-flower > span:nth-child(3) {
+  --petal: 2;
+}
+
+.figs-makers-flower > span:nth-child(4) {
+  --petal: 3;
+}
+
+.figs-makers-flower > span:nth-child(5) {
+  --petal: 4;
+}
+
+.figs-makers-flower::after {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .figs-makers-mark {
+    animation: figs-mark-entrance 5s ease-in-out both;
+  }
+
+  .figs-makers-text {
+    animation: figs-mark-text-in 900ms ease-out 550ms both;
+  }
+
+  .figs-makers-flower > span {
+    animation: figs-petal-in 380ms ease-out calc(950ms + var(--petal, 0) * 160ms) both;
+  }
+}
+
+@keyframes figs-mark-entrance {
+  0%,
+  100% {
+    height: 0;
+    opacity: 0;
+    visibility: hidden;
+  }
+  18%,
+  80% {
+    height: 32px;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@keyframes figs-mark-text-in {
+  from {
+    opacity: 0;
+    translate: 0 3px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes figs-petal-in {
+  from {
+    opacity: 0;
+    scale: 0.35;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
 }
 
 .figs-header-inner {

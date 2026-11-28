@@ -99,7 +99,16 @@ export function Storefront({ children }: { children: ReactNode }) {
   const store = useFigsStore();
   return (
     <div className="figs-page">
-      <div className="figs-announcement">THE ART OF HAND EMBROIDERY · FROM MULTAN, PAKISTAN</div>
+      <div className="figs-makers-mark">
+        <span className="figs-makers-flower" aria-hidden="true">
+          <span />
+          <span />
+          <span />
+          <span />
+          <span />
+        </span>
+        <span className="figs-makers-text">From Multan, Pakistan</span>
+      </div>
       <header className="figs-header">
         <div className="figs-header-inner">
           <div className="flex items-center gap-2">
